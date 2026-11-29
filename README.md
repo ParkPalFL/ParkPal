@@ -221,4 +221,3 @@ An interactive prototype walkthrough will be added here.
 - ParkPal will use URLSession to retrieve JSON data from the API.
 - A clickable "Powered by Queue-Times.com" credit will be displayed inside the application.
 - Parks without API support can still be included in the park directory, but live wait times will be displayed as unavailable.
-EOFcat > README.md <<'EOF'
