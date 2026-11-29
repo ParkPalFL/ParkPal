@@ -131,15 +131,12 @@ The app will aim to include parks from Walt Disney World, Universal Orlando, Sea
 
 ## Wireframes
 
-Hand-sketched wireframes will be added here.
+The following digital wireframes show the layout and navigation of the seven main screens planned for ParkPal.
 
 ### [BONUS] Digital Wireframes & Mockups
 
-Digital wireframes and mockups will be added here.
+![ParkPal Digital Wireframes](ParkPalWireframes.png)
 
-### [BONUS] Interactive Prototype
-
-An interactive prototype walkthrough will be added here.
 
 ## Schema
 
